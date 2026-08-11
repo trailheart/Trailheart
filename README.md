@@ -16,6 +16,7 @@ me = Developer()
 **High School Student studying Electric-Electronics.**
 
 * Contact: **trailheart@vesperaindustries.com**
+* Contact: **contactegehancetinel@gmail.com**
 
 ### Languages & Tools:
 <p left>
