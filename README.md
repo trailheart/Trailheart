@@ -8,7 +8,7 @@ class Developer:
         self.role = "High School Student"
 
     def current_focus(self):
-        return ["Python", "Linux Architecture", "Cybersecurity Basics"]
+        return ["Python", "HTML Learning" "Linux Architecture", "Cybersecurity Basics"]
 
 me = Developer()
 ```
